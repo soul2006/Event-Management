@@ -1,0 +1,245 @@
+/* ================= GLOBAL ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #c9b6b1;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #e6dcd8;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+}
+
+.signup-btn {
+    background: #fff;
+    padding: 6px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #000;
+}
+
+/* ================= VENUES PAGE ================= */
+.venues {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.venue-card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px;
+    width: 300px;
+    text-align: center;
+    background-color: #fff;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+}
+
+.venue-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.venue-card p {
+    margin-top: 10px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.venue-card button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    font-size: 14px;
+    cursor: pointer;
+    background-color: #1e90ff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+}
+
+.venue-card button:hover {
+    background-color: #0066cc;
+}
+
+/* ================= AUTH PAGES (LOGIN/SIGNUP) ================= */
+
+/* Full page background */
+.auth-bg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('../images/home-bg.jpg') no-repeat center center;
+    background-size: cover;
+}
+
+/* Form wrapper */
+.auth-form {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    width: 350px;
+}
+
+/* Form heading */
+.auth-form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Input fields */
+.input-container {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.input-container input,
+.auth-form input[type="email"],
+.auth-form input[type="password"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+/* Password toggle icon */
+.input-container .toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+/* Submit button */
+.auth-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #1e90ff;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.auth-form button:hover {
+    background-color: #0066cc;
+}
+
+/* Error messages */
+.auth-form p.error {
+    color: red;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+/* Links under form */
+.auth-form p a {
+    color: #1e90ff;
+    text-decoration: none;
+}
+
+.auth-form p a:hover {
+    text-decoration: underline;
+}
+
+/* ================= FORM PAGE ================= */
+.form-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.form-card {
+    background: #8f7470;
+    padding: 35px;
+    width: 420px;
+    border-radius: 8px;
+}
+
+.form-card h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.form-card input,
+.form-card select,
+.form-card textarea {
+    width: 100%;
+    padding: 9px;
+    border-radius: 6px;
+    border: none;
+    margin-bottom: 12px;
+    outline: none;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+textarea {
+    height: 70px;
+    resize: none;
+}
+
+.terms {
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.terms input {
+    margin-right: 8px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 10px;
+    background: #d6c2bc;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background: #bfa29c;
+}
